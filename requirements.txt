@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-genai
+pydantic
+python-dotenv
+motor
+bcrypt
+python-jose[cryptography]
+python-multipart
+email-validator

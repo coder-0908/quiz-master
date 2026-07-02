@@ -1,0 +1,92 @@
+{
+  "categories": [
+    {
+      "id": "general",
+      "title": "General Knowledge",
+      "subcategories": [
+        { "id": "current-affairs", "title": "Current Affairs & Latest News", "poolKey": "general-current-affairs" },
+        { "id": "world-facts", "title": "World Facts & Geography", "poolKey": "general-world-facts" },
+        { "id": "history", "title": "History", "poolKey": "general-history" },
+        { "id": "mixed-trivia", "title": "Mixed Trivia", "poolKey": "general-mixed-trivia" },
+        { "id": "famous-people", "title": "Famous People", "poolKey": "general-famous-people" },
+        { "id": "inventions", "title": "Inventions & Discoveries", "poolKey": "general-inventions" }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science & Tech",
+      "subcategories": [
+        { "id": "physics", "title": "Physics", "poolKey": "science-physics" },
+        { "id": "biology", "title": "Biology", "poolKey": "science-biology" },
+        { "id": "chemistry", "title": "Chemistry", "poolKey": "science-chemistry" },
+        { "id": "space", "title": "Space & Astronomy", "poolKey": "science-space" },
+        { "id": "ai-tech", "title": "AI & Technology", "poolKey": "science-ai-tech" },
+        { "id": "environment", "title": "Environment & Earth Science", "poolKey": "science-environment" }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "subcategories": [
+        { "id": "cricket", "title": "Cricket", "poolKey": "sports-cricket" },
+        { "id": "football", "title": "Football", "poolKey": "sports-football" },
+        { "id": "olympics", "title": "Olympics", "poolKey": "sports-olympics" },
+        { "id": "tennis", "title": "Tennis", "poolKey": "sports-tennis" },
+        { "id": "basketball", "title": "Basketball", "poolKey": "sports-basketball" },
+        { "id": "general-sports", "title": "General Sports Trivia", "poolKey": "sports-general" }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Entertainment",
+      "subcategories": [
+        { "id": "movies", "title": "Movies", "poolKey": "entertainment-movies" },
+        { "id": "music", "title": "Music", "poolKey": "entertainment-music" },
+        { "id": "tv-shows", "title": "TV Shows", "poolKey": "entertainment-tv-shows" },
+        { "id": "bollywood", "title": "Bollywood", "poolKey": "entertainment-bollywood" },
+        { "id": "video-games", "title": "Video Games", "poolKey": "entertainment-video-games" },
+        { "id": "anime", "title": "Anime & Cartoons", "poolKey": "entertainment-anime" }
+      ]
+    },
+    {
+      "id": "logic",
+      "title": "Logic & Reasoning",
+      "subcategories": [
+        { "id": "math-puzzles", "title": "Math Puzzles", "poolKey": "logic-math-puzzles" },
+        { "id": "riddles", "title": "Riddles", "poolKey": "logic-riddles" },
+        { "id": "brain-teasers", "title": "Brain Teasers", "poolKey": "logic-brain-teasers" },
+        { "id": "logical-reasoning", "title": "Logical Reasoning", "poolKey": "logic-logical-reasoning" }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "subcategories": [
+        { "id": "countries-capitals", "title": "Countries & Capitals", "poolKey": "geography-countries-capitals" },
+        { "id": "landmarks", "title": "Famous Landmarks", "poolKey": "geography-landmarks" },
+        { "id": "rivers-mountains", "title": "Rivers & Mountains", "poolKey": "geography-rivers-mountains" },
+        { "id": "indian-geography", "title": "Indian Geography", "poolKey": "geography-indian" }
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "Literature & Language",
+      "subcategories": [
+        { "id": "classic-novels", "title": "Classic Novels", "poolKey": "literature-classic-novels" },
+        { "id": "poetry", "title": "Poetry", "poolKey": "literature-poetry" },
+        { "id": "authors", "title": "Famous Authors", "poolKey": "literature-authors" },
+        { "id": "word-play", "title": "Word Play & Vocabulary", "poolKey": "literature-word-play" }
+      ]
+    },
+    {
+      "id": "food-culture",
+      "title": "Food & Culture",
+      "subcategories": [
+        { "id": "world-cuisine", "title": "World Cuisine", "poolKey": "food-world-cuisine" },
+        { "id": "indian-cuisine", "title": "Indian Cuisine", "poolKey": "food-indian-cuisine" },
+        { "id": "festivals", "title": "Festivals & Traditions", "poolKey": "food-festivals" },
+        { "id": "mythology", "title": "Mythology", "poolKey": "food-mythology" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env.*
+.DS_Store
+.idea/
+.vscode/
+node_modules/
